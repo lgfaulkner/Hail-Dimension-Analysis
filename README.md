@@ -72,4 +72,4 @@ When the mesh is watertight, the CSV and terminal output also include:
 
 ## Watertight Mesh Status
 
-Volume, equivalent-sphere diameter, and estimated mass are skipped when `mesh.is_watertight` is `False`. The script reports this status in the terminal and CSV. A visually complete STL can still fail Trimesh's topological watertight check due to boundary edges or other mesh topology.
+Volume, equivalent-sphere diameter, and estimated mass are skipped when `mesh.is_watertight` is `False`. The script reports this status in the terminal and CSV. A visually complete STL can still fail Trimesh's topological watertight check due to boundary edges or other mesh topology issues.
