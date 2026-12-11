@@ -25,7 +25,7 @@ Place the STL file in the `Mesh Files` folder. The script currently uses:
 Mesh Files/potential OK record.stl
 ```
 
-To analyze a different file, change `STL_PATH` near the top of `Record Hail Anaylsis.py`:
+To analyze a different file, change `STL_PATH` near the top of `Hail Dimension Analysis.py`:
 
 ```python
 STL_PATH = "Mesh Files/your-file-name.stl"
@@ -38,7 +38,7 @@ The STL coordinates must use inches. The script is configured for inch-based geo
 Open a terminal in this project directory and run:
 
 ```powershell
-python "Record Hail Anaylsis.py"
+python "Hail Dimension Analysis.py"
 ```
 
 Keep the Matplotlib plot window open to inspect the static 3D view. The script creates all generated files in the `output` folder.
