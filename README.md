@@ -1,7 +1,6 @@
 # Record Hail Analysis
 
 This Python script analyzes a hailstone STL mesh and calculates dimensional and physical properties. It also creates a static 3D PNG, a CSV results file, and an interactive HTML 3D view.
-test
 
 ## Requirements
 

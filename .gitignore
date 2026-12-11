@@ -3,4 +3,5 @@ __pycache__/
 *.pyc
 Mesh Files/
 *.stl
+.vscode/
 
