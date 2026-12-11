@@ -41,7 +41,7 @@ Open a terminal in this project directory and run:
 python "Hail Dimension Analysis.py"
 ```
 
-Keep the Matplotlib plot window open to inspect the static 3D view. The script creates all generated files in the `output` folder.
+Keep the Matplotlib plot window open to inspect the static 3D view. The script creates the `output` folder if needed and saves all generated files there.
 
 ## Output Files
 

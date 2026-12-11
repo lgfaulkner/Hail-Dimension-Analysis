@@ -97,6 +97,7 @@ if mesh.is_watertight:
         ("Ice density", ICE_DENSITY, "g/cm^3"),
     ])
 
+CSV_PATH.parent.mkdir(parents=True, exist_ok=True)
 with open(CSV_PATH, "w", newline="", encoding="utf-8") as csv_file:
     writer = csv.writer(csv_file)
     writer.writerow(["Measurement", "Value", "Units"])
